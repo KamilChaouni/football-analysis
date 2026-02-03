@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# YOLO outputs / exports / inputs
+runs/
+output_videos/
+input/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Data / outputs
+data/
+datasets/
+outputs/
+re
